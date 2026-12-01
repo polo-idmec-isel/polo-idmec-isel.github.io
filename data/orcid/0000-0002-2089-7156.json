@@ -40,6 +40,14 @@
   "url": ""
  },
  {
+  "titulo": "Analysis of a Football Kick by Means of Artificial Intelligence",
+  "ano": 2021,
+  "tipo": "conference-abstract",
+  "revista": "SYMCOMP2021 - 5th International Conference on Numerical and Symbolic Computation Developments and Applications",
+  "doi": "",
+  "url": ""
+ },
+ {
   "titulo": "Dynamic Behavior of 3D Printed Beams",
   "ano": 2019,
   "tipo": "conference-paper",
@@ -94,6 +102,14 @@
   "revista": "Lecture Notes in Computational Vision and Biomechanics",
   "doi": "10.1007/978-3-319-68195-5_30",
   "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85032356794&partnerID=MN8TOARS"
+ },
+ {
+  "titulo": "VipIMAGE 2017",
+  "ano": 2018,
+  "tipo": "book",
+  "revista": "Springer International Publishing",
+  "doi": "10.1007/978-3-319-68195-5",
+  "url": "http://dx.doi.org/10.1007/978-3-319-68195-5"
  },
  {
   "titulo": "FINITE ELEMENT TECHNIQUES FOR MEDICAL IMAGE PROCESSING",

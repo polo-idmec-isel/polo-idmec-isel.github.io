@@ -1,6 +1,6 @@
 [
  {
-  "titulo": "[CI.54] A Personal Digital Assistant Leveraged by  Large Language Models",
+  "titulo": "[CI.53] A Personal Digital Assistant Leveraged by  Large Language Models",
   "ano": 2027,
   "tipo": "conference-paper",
   "revista": "International Conference on Artificial Intelligence, Computer, Data Sciences, and Applications (ACDSA)",
@@ -16,7 +16,7 @@
   "url": "https://doi.org/10.1007/978-3-032-30518-3_10"
  },
  {
-  "titulo": "[CI.52] Improving Neural Architecture Search Models with Evolutionary Algorithms",
+  "titulo": "[CI.51] Improving Neural Architecture Search Models with Evolutionary Algorithms",
   "ano": 2026,
   "tipo": "conference-paper",
   "revista": "Innovative Perspectives on Computational Intelligence and Data Science, INNOComp2026",
@@ -24,7 +24,7 @@
   "url": ""
  },
  {
-  "titulo": "[CI.53] A Prototype for Near-real-time Alarmistics with Machine Learning Techniques",
+  "titulo": "[CI.52] A Prototype for Near-real-time Alarmistics with Machine Learning Techniques",
   "ano": 2026,
   "tipo": "conference-paper",
   "revista": "Innovative Perspectives on Computational Intelligence and Data Science, INNOComp2026",
@@ -32,7 +32,7 @@
   "url": ""
  },
  {
-  "titulo": "[CI.51] Artificial Intelligence Driven Emotion-Aware Public Speaking Coach",
+  "titulo": "[CI.50] Artificial Intelligence Driven Emotion-Aware Public Speaking Coach",
   "ano": 2026,
   "tipo": "conference-paper",
   "revista": "International Conference on Computer-Human Interaction Research and Applications, CHIRA2026",
@@ -40,7 +40,7 @@
   "url": ""
  },
  {
-  "titulo": "Emotion-Aware Public Speaking Coach Using Local Large Language Models",
+  "titulo": "[CN.34] CANDeck Studio Dashboard - a Modular Desktop Platform for Automotive Telemetry Analysis",
   "ano": 2026,
   "tipo": "conference-paper",
   "revista": "Portuguese Conference on Pattern  Recognition (RECPAD)",
@@ -48,7 +48,7 @@
   "url": ""
  },
  {
-  "titulo": "[CN.34] CANDeck Studio Dashboard - a Modular Desktop Platform for Automotive Telemetry Analysis",
+  "titulo": "[CN.35] Emotion-Aware Public Speaking Coach Using Local Large Language Models",
   "ano": 2026,
   "tipo": "conference-paper",
   "revista": "Portuguese Conference on Pattern  Recognition (RECPAD)",
@@ -80,26 +80,10 @@
   "url": ""
  },
  {
-  "titulo": "[CI.50] BEAT: An Integrated Algo Trading System for Optimizing Battery Energy Storage in Multi-Market Power Systems",
-  "ano": 2026,
-  "tipo": "conference-paper",
-  "revista": "Conference on Sustainable Development of Energy, Water and Environment Systems, SDEWES2026",
-  "doi": "",
-  "url": ""
- },
- {
   "titulo": "[CI.49] Text and Speech Emotion Recognition for Human–Computer Interaction",
   "ano": 2026,
   "tipo": "conference-paper",
   "revista": "International Conference on Human-Computer Interaction (HCI)",
-  "doi": "",
-  "url": ""
- },
- {
-  "titulo": "Artificial Intelligence Driven Emotion-Aware Public Speaking Coach",
-  "ano": 2026,
-  "tipo": "conference-paper",
-  "revista": "International Conference on Computer-Human Interaction Research and Applications (CHIRA)",
   "doi": "",
   "url": ""
  },

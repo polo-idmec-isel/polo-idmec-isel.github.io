@@ -32,20 +32,20 @@
   "url": ""
  },
  {
+  "titulo": "Characterization of the movement associated with the manipulation of a microtome and its pathologies",
+  "ano": 2023,
+  "tipo": "conference-abstract",
+  "revista": "SYMCOMP 2023 - 6th International Conference on Numerical and Symbolic Computation: Developments and Applications",
+  "doi": "",
+  "url": ""
+ },
+ {
   "titulo": "A study on the static behavior of functionally graded I-shaped beams",
   "ano": 2023,
   "tipo": "journal-article",
   "revista": "Aims Materials Science",
   "doi": "10.3934/matersci.2024002",
   "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85184228602&partnerID=MN8TOARS"
- },
- {
-  "titulo": "Characterization of the movement associated with the manipulation of a microtome and its pathologies",
-  "ano": 2023,
-  "tipo": "conference-paper",
-  "revista": "",
-  "doi": "",
-  "url": ""
  },
  {
   "titulo": "Analysis of a Football Kick by Means of Artificial Intelligence",
@@ -112,10 +112,10 @@
   "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85040724305&partnerID=MN8TOARS"
  },
  {
-  "titulo": "Identification of Damage in Composite Materials Using Digital Image Correlation and Thermoelastic Stress Analysis",
+  "titulo": "Design of a Laminated Composite Multi-Cell Structure Subjected to Torsion",
   "ano": 2014,
   "tipo": "conference-paper",
-  "revista": "MechComp2014 – International Conference on Mechanics of Composites",
+  "revista": "ICAS 2014 – 29th Congress of the International Council of the Aeronautical Sciences",
   "doi": "",
   "url": ""
  },
@@ -132,6 +132,14 @@
   "ano": 2013,
   "tipo": "conference-paper",
   "revista": "SYMCOMP 2013 - International Conference on  Algebraic and Symbolic Computation, ECCOMAS Thematic Conference, September 9-10, Lisboa, Portugal, 2013",
+  "doi": "",
+  "url": ""
+ },
+ {
+  "titulo": "Modelling of Laminated Composite Multi-cell Structure using Particle Swarm Optimization",
+  "ano": 2013,
+  "tipo": "conference-paper",
+  "revista": "SYMCOMP 2013 - 1st International Conference on Algebraic and Symbolic Computation",
   "doi": "",
   "url": ""
  },

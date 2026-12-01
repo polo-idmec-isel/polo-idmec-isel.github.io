@@ -1,5 +1,13 @@
 [
  {
+  "titulo": "Mapping of in-plane biaxial fatigue crack propagation under different loading conditions using finite-element simulations and neural-network surrogate modelling",
+  "ano": 2026,
+  "tipo": "journal-article",
+  "revista": "International Journal of Structural Integrity",
+  "doi": "10.1108/ijsi-07-2026-0148",
+  "url": "http://dx.doi.org/10.1108/ijsi-07-2026-0148"
+ },
+ {
   "titulo": "Multi-objective optimisation of sandwich panels for lightweight vibroacoustic performance using the direct multisearch algorithm and sublaminate formulation",
   "ano": 2026,
   "tipo": "journal-article",
